@@ -1,6 +1,6 @@
 ##  Visual identity
 
-BlushCalc features a cute and delicate kawaii-inspired design, with soft pastel colors:
+BlushCalc features a cute and delicate inspired design, with soft pastel colors:
 
 <img width="500" alt="BlushCalc Color Palette" src="https://github.com/user-attachments/assets/d6c45622-4fc2-45f3-8510-02ddbb205da6" />
 
