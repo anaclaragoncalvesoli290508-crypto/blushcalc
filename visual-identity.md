@@ -21,3 +21,15 @@ BlushCalc features a cute and delicate inspired design, with soft pastel colors:
 <img width="500" alt="BlushCalc Color Pallette" src="https://github.com/user-attachments/assets/3d3c3b8e-9132-4f96-b9bb-23fd94b7751f" />
 
 - Text: #98677F
+
+## Design style
+
+- Kawaii aesthetic
+- Soft and delicate appearance
+- Rounded buttons
+- Cute decorative details
+- Light and comfortable interface
+
+## Interface inspiration
+
+The calculator will combine pastel colors, a friendly layout and simple navigation to create a pleasant user experience.
