@@ -2,9 +2,6 @@
 
 BlushCalc features a cute and delicate kawaii-inspired design, with soft pastel colors:
 
-- Soft Pink: #F8BBD0
-- Pale Lavender: #F3EAF8
-- Text: #98677F
 <img width="500" alt="BlushCalc Color Palette" src="https://github.com/user-attachments/assets/d6c45622-4fc2-45f3-8510-02ddbb205da6" />
 
 - Cream: #FFF8F0
@@ -12,3 +9,15 @@ BlushCalc features a cute and delicate kawaii-inspired design, with soft pastel 
 <img width="500" alt="BlushCalc Color Palette" src="https://github.com/user-attachments/assets/8c6e8be5-9ce0-4afd-8449-12eb4ac1c34f" />
 
 - Baby Pink: #FCE4EC
+
+<img width="500" alt="BlushCalc Color Palette" src="https://github.com/user-attachments/assets/2112a46e-ad8c-41cf-bddc-7df76ffd92db" />
+
+- Soft Pink: #F8BBD0
+
+- <img width="500" alt="BlushCalc Color Pallette" src="https://github.com/user-attachments/assets/9b635779-6fa3-41fb-9296-a6313ba8fcfd" />
+
+- Pale Lavender: #F3EAF8
+
+<img width="500" alt="BlushCalc Color Pallette" src="https://github.com/user-attachments/assets/3d3c3b8e-9132-4f96-b9bb-23fd94b7751f" />
+
+- Text: #98677F
