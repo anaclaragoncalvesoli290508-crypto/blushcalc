@@ -33,3 +33,27 @@ BlushCalc features a cute and delicate inspired design, with soft pastel colors:
 ## Interface inspiration
 
 The calculator will combine pastel colors, a friendly layout and simple navigation to create a pleasant user experience.
+
+## Typography
+
+- Rounded fonts
+- Easy-to-read numbers
+- Clear and simple text
+- Soft visual appearance
+
+## UI Components
+
+- Rounded calculator buttons
+- Soft pink number buttons
+- Pale lavender operation buttons
+- Pink equals button
+- Cream-colored background
+- Rounded display screen
+
+## Layout
+
+- Simple and organized interface
+- Centered calculator
+- Comfortable spacing between buttons
+- Consistent colors and rounded shapes
+- Clean and intuitive navigation
