@@ -24,7 +24,7 @@ BlushCalc features a cute and delicate inspired design, with soft pastel colors:
 
 ## Design style
 
-- Kawaii aesthetic
+- Cute and aesthetic
 - Soft and delicate appearance
 - Rounded buttons
 - Cute decorative details
