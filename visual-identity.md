@@ -14,7 +14,7 @@ BlushCalc features a cute and delicate inspired design, with soft pastel colors:
 
 - Soft Pink: #F8BBD0
 
-- <img width="500" alt="BlushCalc Color Pallette" src="https://github.com/user-attachments/assets/9b635779-6fa3-41fb-9296-a6313ba8fcfd" />
+ <img width="500" alt="BlushCalc Color Pallette" src="https://github.com/user-attachments/assets/9b635779-6fa3-41fb-9296-a6313ba8fcfd" />
 
 - Pale Lavender: #F3EAF8
 
